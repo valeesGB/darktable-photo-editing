@@ -1,0 +1,53 @@
+{
+  "source_dir": "/path/to/local_raw_work",
+  "output_dir": "/path/to/output_edited",
+  "print_subdir": true,
+  "photos": [
+    {
+      "file": "IMG_0001.ARW",
+      "style": "portra_lobby_warm",
+      "ev": 0.68,
+      "dn_mode": "chroma",
+      "dn_str": 1.0,
+      "te": "soft"
+    },
+    {
+      "file": "IMG_0002.ARW",
+      "style": "portra_editorial",
+      "ev": 0.88,
+      "dn_mode": "full",
+      "dn_str": 0.50,
+      "te": "soft"
+    },
+    {
+      "file": "IMG_0003.ARW",
+      "style": "portra_editorial",
+      "ev": 0.74,
+      "black": 0.0010,
+      "wb_cool": 0.0011,
+      "dn_mode": "full",
+      "dn_str": 0.50,
+      "te": "soft"
+    },
+    {
+      "file": "IMG_0004.ARW",
+      "style": "fisheye_editorial",
+      "ev": 0.06,
+      "dn_mode": "chroma",
+      "dn_str": 1.0,
+      "te": "soft"
+    },
+    {
+      "file": "candid_35mm.jpg",
+      "style": "analog_35mm_roll",
+      "ev": 0.26,
+      "crop": [0.18, 0.25, 0.79, 0.86],
+      "width": 1200,
+      "height": 1600,
+      "upscale": true,
+      "quality": 92,
+      "vignette": {"scale": 78.0, "falloff": 55.0, "brightness": -0.22, "saturation": -0.08},
+      "grain": {"iso": 1400, "strength": 30.0, "midtone_bias": 85.0}
+    }
+  ]
+}
